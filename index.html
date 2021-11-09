@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web3 NFT Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h2>My NFT Vault</h2>
+            <button id="connect-btn">Connect Wallet</button>
+        </header>
+        <div id="network-warning" class="hidden">Please switch to Rinkeby Test Network</div>
+        <div class="gallery-info">
+            <span id="total-count">0 NFTs Loaded</span>
+        </div>
+        <input type="text" id="search" placeholder="Filter by collection name...">
+        <div id="gallery" class="grid"></div>
+    </div>
+</body>
+</html>
