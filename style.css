@@ -1,0 +1,17 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #1e1b4b);
+    color: #fff;
+    font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+.app {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
